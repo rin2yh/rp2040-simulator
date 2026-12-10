@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/hajimehoshi/ebiten/v2 v2.10.7
-	golang.org/x/image v0.46.0
+	golang.org/x/image v0.48.0
 	golang.org/x/tools v0.53.0
 	tinygo.org/x/drivers v0.37.0
 )
@@ -22,5 +22,5 @@ require (
 	golang.org/x/mod v0.43.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.42.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 )
